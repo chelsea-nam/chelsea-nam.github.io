@@ -39,6 +39,10 @@ feature_row_PI:
     More details about Chelsea's bio can be found here: [Chelsea's CV](https://chelsea-nam.github.io/about/)"
 
 feature_row_grad:
+  - image_path: /assets/DJohnson_headshot.jpg
+    alt: "David's headshot"
+    title: "David Johnson"
+    excerpt: "PhD student (joined 2026 Spring)"
   - image_path: /assets/profile_tdao.jpg
     alt: "Tan's headshot"
     title: "Tan Dao"
