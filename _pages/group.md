@@ -13,20 +13,20 @@ header:
 feature_row_group:
   - image_path: /assets/joint_group_photo_Dec2026.jpg
     alt: "NAM & WING group at holiday-themed joint mini conference"
-    excerpt: "Nam Lab & Wing Lab at the joint group mini-conference <br>
-    December 2026<br>
+    excerpt: "<b>Nam Lab & Wing Lab at the joint group mini-conference </b><br>
+    <i>December 2026</i><br>
     (left to right) Chelsea, Grace, Allison, Michael, Melina, Sam, Lilly, Jojo, Dana, Graham, Tan and Jacob"
 
   - image_path: /assets/group_photo_Sep_2026.jpg
     alt: "NAM group at FSU EOAS Fluids Social with OU RaXPol radar"
-    excerpt: "Nam Lab in front of OU RaXPol radar at department social <br>
-    September 2026<br>
+    excerpt: "<b>Nam Lab in front of OU RaXPol radar at department social </b><br>
+    <i>September 2026</i><br>
     (left to right) Dana, Tan, Connor, Chelsea and Lilly"
 
   - image_path: /assets/group_photo_AMS_trop.jpg
     alt: "NAM group at AMS tropical San Diego"
-    excerpt: "Nam Lab in San Diego at AMS Tropical & Hurricane Conference <br>
-    April 2026<br>
+    excerpt: "<b>Nam Lab in San Diego at AMS Tropical & Hurricane Conference</b> <br>
+    <i>April 2026</i><br>
     (left to right) Abe, Connor, Chelsea, and Tan"
 
 
