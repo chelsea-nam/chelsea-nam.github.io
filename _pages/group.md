@@ -11,6 +11,12 @@ header:
 
 
 feature_row_group:
+  - image_path: /assets/joint_group_photo_Dec2026.jpg
+    alt: "NAM & WING group at holiday-themed joint mini conference"
+    excerpt: "Nam Lab & Wing Lab at the joint group mini-conference <br>
+    December 2026<br>
+    (left to right) Chelsea, Grace, Allison, Michael, Melina, Sam, Lilly, Jojo, Dana, Graham, Tan and Jacob"
+
   - image_path: /assets/group_photo_Sep_2026.jpg
     alt: "NAM group at FSU EOAS Fluids Social with OU RaXPol radar"
     excerpt: "Nam Lab in front of OU RaXPol radar at department social <br>
@@ -50,7 +56,7 @@ feature_row_undergrad:
   - image_path: /assets/headshot_Dana.jpeg
     alt: "Dana's heasdshot"
     title: "Dana"
-    excerpt: "Undergraduate Honor's student (joined 2026 Spring)"
+    excerpt: "Undergraduate WIMSE intern student (joined 2026 Spring)"
 
 ---
 # Tropical Cyclone & Radar Research Lab
